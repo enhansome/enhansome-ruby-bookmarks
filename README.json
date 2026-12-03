@@ -125,7 +125,7 @@
             "open_issues": 77,
             "owner": "rubocop",
             "repo": "ruby-style-guide",
-            "stars": 16537,
+            "stars": 16536,
             "topics": [
               "rubocop",
               "ruby",
@@ -171,7 +171,7 @@
             "open_issues": 43,
             "owner": "rubocop",
             "repo": "rails-style-guide",
-            "stars": 6502,
+            "stars": 6501,
             "topics": [
               "rails",
               "rubocop",
@@ -205,7 +205,7 @@
                 "open_issues": 993,
                 "owner": "atom",
                 "repo": "atom",
-                "stars": 60668,
+                "stars": 60667,
                 "topics": [
                   "atom",
                   "editor",
@@ -264,8 +264,8 @@
                 "id": 4095287,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-01T15:19:27Z",
-                "open_issues": 181,
+                "last_commit": "2026-12-03T06:43:04Z",
+                "open_issues": 187,
                 "owner": "rubocop",
                 "repo": "rubocop",
                 "stars": 12927,
@@ -296,7 +296,7 @@
                 "open_issues": 36,
                 "owner": "whitesmith",
                 "repo": "rubycritic",
-                "stars": 3507,
+                "stars": 3506,
                 "topics": [
                   "best-practices",
                   "metrics",
@@ -319,8 +319,8 @@
                 "id": 13929787,
                 "language": "Kotlin",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-12-02T04:12:22Z",
-                "open_issues": 3,
+                "last_commit": "2026-12-03T00:22:40Z",
+                "open_issues": 0,
                 "owner": "SonarSource",
                 "repo": "sonarlint-intellij",
                 "stars": 641,
@@ -351,7 +351,7 @@
                 "open_issues": 6,
                 "owner": "rubocop",
                 "repo": "guard-rubocop",
-                "stars": 261,
+                "stars": 260,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -376,7 +376,7 @@
                 "language": "Shell",
                 "license": "MIT",
                 "last_commit": "2026-07-14T14:02:43Z",
-                "open_issues": 22,
+                "open_issues": 24,
                 "owner": "rbenv",
                 "repo": "rbenv",
                 "stars": 16755,
@@ -451,11 +451,11 @@
                 "id": 2441517,
                 "language": "Ruby",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-12-01T23:23:58Z",
+                "last_commit": "2026-12-03T04:10:49Z",
                 "open_issues": 74,
                 "owner": "puma",
                 "repo": "puma",
-                "stars": 7934,
+                "stars": 7936,
                 "topics": [
                   "multithreading",
                   "rack",
@@ -486,7 +486,7 @@
                     "open_issues": 13,
                     "owner": "powder-rb",
                     "repo": "powder",
-                    "stars": 1276,
+                    "stars": 1275,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:22:04.133Z"
@@ -524,7 +524,7 @@
                 "open_issues": 122,
                 "owner": "basecamp",
                 "repo": "pow",
-                "stars": 3398,
+                "stars": 3397,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -580,7 +580,7 @@
                 "open_issues": 75,
                 "owner": "capistrano",
                 "repo": "capistrano",
-                "stars": 13011,
+                "stars": 13009,
                 "topics": [
                   "capistrano",
                   "deployment",
@@ -602,11 +602,11 @@
                 "id": 108278,
                 "language": "Ruby",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T22:46:04Z",
-                "open_issues": 397,
+                "last_commit": "2026-12-03T03:34:46Z",
+                "open_issues": 395,
                 "owner": "chef",
                 "repo": "chef",
-                "stars": 8276,
+                "stars": 8279,
                 "topics": [
                   "automation",
                   "cfgmgt",
@@ -690,7 +690,7 @@
                 "open_issues": 374,
                 "owner": "httpie",
                 "repo": "cli",
-                "stars": 38791,
+                "stars": 38811,
                 "topics": [
                   "api",
                   "api-client",
@@ -732,7 +732,7 @@
                 "open_issues": 72,
                 "owner": "ddollar",
                 "repo": "foreman",
-                "stars": 6166,
+                "stars": 6165,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -753,7 +753,7 @@
                 "open_issues": 59,
                 "owner": "troessner",
                 "repo": "reek",
-                "stars": 4137,
+                "stars": 4136,
                 "topics": [
                   "linters",
                   "parsing",
@@ -783,7 +783,7 @@
                 "open_issues": 123,
                 "owner": "mojombo",
                 "repo": "god",
-                "stars": 2220,
+                "stars": 2219,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -836,7 +836,7 @@
                 "open_issues": 19,
                 "owner": "kostya",
                 "repo": "eye",
-                "stars": 1194,
+                "stars": 1193,
                 "topics": [
                   "daemonize",
                   "monitoring",
@@ -875,7 +875,7 @@
                 "open_issues": 53,
                 "owner": "thoughtbot",
                 "repo": "paperclip",
-                "stars": 9014,
+                "stars": 9013,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -896,7 +896,7 @@
                 "open_issues": 145,
                 "owner": "ctran",
                 "repo": "annotate_models",
-                "stars": 4470,
+                "stars": 4469,
                 "topics": [
                   "activerecord",
                   "rails",
@@ -942,7 +942,7 @@
                 "open_issues": 81,
                 "owner": "activerecord-hackery",
                 "repo": "squeel",
-                "stars": 2376,
+                "stars": 2375,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -989,7 +989,7 @@
                 "open_issues": 4,
                 "owner": "kvokka",
                 "repo": "pp_sql",
-                "stars": 274,
+                "stars": 273,
                 "topics": [
                   "beautifier",
                   "beautify",
@@ -1019,11 +1019,11 @@
                 "id": 812393,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-01T21:04:13Z",
+                "last_commit": "2026-12-02T22:57:31Z",
                 "open_issues": 107,
                 "owner": "ruby-grape",
                 "repo": "grape",
-                "stars": 10009,
+                "stars": 10007,
                 "topics": [
                   "api",
                   "grape",
@@ -1045,11 +1045,11 @@
                 "id": 1585433,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-02T04:49:03Z",
+                "last_commit": "2026-12-02T23:32:55Z",
                 "open_issues": 0,
                 "owner": "nesquena",
                 "repo": "rabl",
-                "stars": 3624,
+                "stars": 3623,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1070,7 +1070,7 @@
                 "open_issues": 3,
                 "owner": "savonrb",
                 "repo": "savon",
-                "stars": 2086,
+                "stars": 2085,
                 "topics": [
                   "ruby",
                   "soap",
@@ -1091,8 +1091,8 @@
                 "id": 14134534,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-30T14:03:36Z",
-                "open_issues": 23,
+                "last_commit": "2026-12-02T14:01:36Z",
+                "open_issues": 22,
                 "owner": "interagent",
                 "repo": "committee",
                 "stars": 958,
@@ -1116,7 +1116,7 @@
                 "open_issues": 19,
                 "owner": "interagent",
                 "repo": "pliny",
-                "stars": 811,
+                "stars": 810,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1144,7 +1144,7 @@
                 "open_issues": 251,
                 "owner": "heartcombo",
                 "repo": "devise",
-                "stars": 24346,
+                "stars": 24344,
                 "topics": [
                   "authentication",
                   "devise",
@@ -1166,11 +1166,11 @@
                 "id": 587311,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-01T15:30:35Z",
-                "open_issues": 6,
+                "last_commit": "2026-12-03T06:46:04Z",
+                "open_issues": 1,
                 "owner": "omniauth",
                 "repo": "omniauth",
-                "stars": 8103,
+                "stars": 8102,
                 "topics": [
                   "authentication",
                   "hacktoberfest",
@@ -1217,7 +1217,7 @@
                 "open_issues": 75,
                 "owner": "NoamB",
                 "repo": "sorcery",
-                "stars": 2294,
+                "stars": 2293,
                 "topics": [
                   "authentication",
                   "rails",
@@ -1249,7 +1249,7 @@
                 "open_issues": 17,
                 "owner": "varvet",
                 "repo": "pundit",
-                "stars": 8516,
+                "stars": 8515,
                 "topics": [
                   "ruby"
                 ]
@@ -1364,7 +1364,7 @@
                 "open_issues": 2,
                 "owner": "brandonhilkert",
                 "repo": "sucker_punch",
-                "stars": 2622,
+                "stars": 2621,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1402,8 +1402,8 @@
                 "id": 39947871,
                 "language": "Ruby",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T23:00:16Z",
-                "open_issues": 95,
+                "last_commit": "2026-12-03T10:27:17Z",
+                "open_issues": 87,
                 "owner": "karafka",
                 "repo": "karafka",
                 "stars": 2254,
@@ -1448,7 +1448,7 @@
                 "open_issues": 48,
                 "owner": "tobi",
                 "repo": "delayed_job",
-                "stars": 2176,
+                "stars": 2175,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1491,11 +1491,11 @@
                 "id": 5165118,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-02T04:49:23Z",
+                "last_commit": "2026-12-02T23:34:03Z",
                 "open_issues": 0,
                 "owner": "nesquena",
                 "repo": "backburner",
-                "stars": 441,
+                "stars": 440,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1544,7 +1544,7 @@
                 "open_issues": 0,
                 "owner": "seyhunak",
                 "repo": "twitter-bootstrap-rails",
-                "stars": 4459,
+                "stars": 4458,
                 "topics": [
                   "bootstrap",
                   "bootstrap-generator",
@@ -1577,7 +1577,7 @@
                 "open_issues": 13,
                 "owner": "piotrmurach",
                 "repo": "tty",
-                "stars": 2528,
+                "stars": 2527,
                 "topics": [
                   "cli",
                   "cli-app",
@@ -1605,7 +1605,7 @@
                 "open_issues": 4,
                 "owner": "fazibear",
                 "repo": "colorize",
-                "stars": 1285,
+                "stars": 1284,
                 "topics": [
                   "ansi-escape-sequences",
                   "gem",
@@ -1637,7 +1637,7 @@
                 "open_issues": 133,
                 "owner": "sass",
                 "repo": "sass",
-                "stars": 15384,
+                "stars": 15380,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1737,7 +1737,7 @@
                 "open_issues": 19,
                 "owner": "bkeepers",
                 "repo": "dotenv",
-                "stars": 6769,
+                "stars": 6768,
                 "topics": [
                   "dotenv",
                   "ruby"
@@ -1761,7 +1761,7 @@
                 "open_issues": 60,
                 "owner": "laserlemon",
                 "repo": "figaro",
-                "stars": 3740,
+                "stars": 3739,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1810,7 +1810,7 @@
                 "open_issues": 101,
                 "owner": "deivid-rodriguez",
                 "repo": "byebug",
-                "stars": 3355,
+                "stars": 3353,
                 "topics": [
                   "byebug",
                   "debugger",
@@ -1839,11 +1839,11 @@
                 "id": 30985840,
                 "language": "Ruby",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-30T23:29:48Z",
-                "open_issues": 84,
+                "last_commit": "2026-12-02T19:38:04Z",
+                "open_issues": 88,
                 "owner": "solidusio",
                 "repo": "solidus",
-                "stars": 5347,
+                "stars": 5346,
                 "topics": [
                   "ecommerce",
                   "ecommerce-framework",
@@ -1873,7 +1873,7 @@
                 "open_issues": 1,
                 "owner": "FastSpring",
                 "repo": "fastspring-ruby",
-                "stars": 22,
+                "stars": 21,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -1922,7 +1922,7 @@
                 "open_issues": 25,
                 "owner": "layervault",
                 "repo": "psd.rb",
-                "stars": 3113,
+                "stars": 3112,
                 "topics": [
                   "document",
                   "file-format",
@@ -1968,7 +1968,7 @@
                 "id": 22215041,
                 "language": "C++",
                 "license": "MIT",
-                "last_commit": "2026-11-30T09:54:53Z",
+                "last_commit": "2026-12-02T11:11:17Z",
                 "open_issues": 4,
                 "owner": "rmagick",
                 "repo": "rmagick",
@@ -2000,11 +2000,11 @@
                 "id": 1918677,
                 "language": "Ruby",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T01:11:30Z",
-                "open_issues": 133,
+                "last_commit": "2026-12-03T09:21:00Z",
+                "open_issues": 129,
                 "owner": "fluent",
                 "repo": "fluentd",
-                "stars": 13631,
+                "stars": 13633,
                 "topics": [
                   "cncf",
                   "data-collector",
@@ -2031,7 +2031,7 @@
                 "open_issues": 46,
                 "owner": "shadabahmed",
                 "repo": "logstasher",
-                "stars": 816,
+                "stars": 815,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2052,7 +2052,7 @@
                 "open_issues": 2,
                 "owner": "le0pard",
                 "repo": "mongodb_logger",
-                "stars": 141,
+                "stars": 140,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2143,7 +2143,7 @@
                 "open_issues": 255,
                 "owner": "mikel",
                 "repo": "mail",
-                "stars": 3668,
+                "stars": 3667,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2206,7 +2206,7 @@
                 "open_issues": 0,
                 "owner": "mailgun",
                 "repo": "mailgun-ruby",
-                "stars": 488,
+                "stars": 487,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2234,7 +2234,7 @@
                 "open_issues": 30,
                 "owner": "github",
                 "repo": "markup",
-                "stars": 6057,
+                "stars": 6056,
                 "topics": [
                   "readme"
                 ]
@@ -2257,7 +2257,7 @@
                 "open_issues": 127,
                 "owner": "vmg",
                 "repo": "redcarpet",
-                "stars": 5077,
+                "stars": 5076,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2333,7 +2333,7 @@
                 "open_issues": 5,
                 "owner": "ruby-amqp",
                 "repo": "amqp",
-                "stars": 623,
+                "stars": 622,
                 "topics": [
                   "eventmachine",
                   "rabbitmq",
@@ -2407,7 +2407,7 @@
                 "open_issues": 104,
                 "owner": "prawnpdf",
                 "repo": "prawn",
-                "stars": 4821,
+                "stars": 4820,
                 "topics": [
                   "pdf",
                   "pdf-generator",
@@ -2433,7 +2433,7 @@
                 "open_issues": 201,
                 "owner": "eventmachine",
                 "repo": "eventmachine",
-                "stars": 4283,
+                "stars": 4282,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2454,7 +2454,7 @@
                 "open_issues": 109,
                 "owner": "awesome-print",
                 "repo": "awesome_print",
-                "stars": 4070,
+                "stars": 4069,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2475,7 +2475,7 @@
                 "open_issues": 1,
                 "owner": "petergoldstein",
                 "repo": "dalli",
-                "stars": 3111,
+                "stars": 3110,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2496,7 +2496,7 @@
                 "open_issues": 42,
                 "owner": "rpush",
                 "repo": "rpush",
-                "stars": 2200,
+                "stars": 2199,
                 "topics": [
                   "apns",
                   "apns2",
@@ -2529,11 +2529,11 @@
                 "id": 935822,
                 "language": "Ruby",
                 "license": "BSD-2-Clause",
-                "last_commit": "2026-12-01T21:21:35Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-03T07:34:17Z",
+                "open_issues": 27,
                 "owner": "rubyzip",
                 "repo": "rubyzip",
-                "stars": 1435,
+                "stars": 1434,
                 "topics": [
                   "aes-encryption",
                   "encryption",
@@ -2579,11 +2579,11 @@
                 "id": 2824580,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-02T04:49:13Z",
+                "last_commit": "2026-12-02T23:34:47Z",
                 "open_issues": 0,
                 "owner": "nesquena",
                 "repo": "dante",
-                "stars": 326,
+                "stars": 325,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2868,7 +2868,7 @@
                 "open_issues": 37,
                 "owner": "grosser",
                 "repo": "parallel",
-                "stars": 4268,
+                "stars": 4267,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2889,7 +2889,7 @@
                 "open_issues": 4,
                 "owner": "meh",
                 "repo": "ruby-thread",
-                "stars": 520,
+                "stars": 519,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2917,7 +2917,7 @@
                 "open_issues": 3,
                 "owner": "flyerhzm",
                 "repo": "bullet",
-                "stars": 7349,
+                "stars": 7348,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2938,7 +2938,7 @@
                 "open_issues": 40,
                 "owner": "MiniProfiler",
                 "repo": "rack-mini-profiler",
-                "stars": 3905,
+                "stars": 3904,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -2959,7 +2959,7 @@
                 "open_issues": 9,
                 "owner": "travisjeffery",
                 "repo": "timecop",
-                "stars": 3422,
+                "stars": 3421,
                 "topics": [
                   "rails",
                   "ruby",
@@ -2985,7 +2985,7 @@
                 "open_issues": 18,
                 "owner": "peek",
                 "repo": "peek",
-                "stars": 3175,
+                "stars": 3174,
                 "topics": [
                   "elasticsearch",
                   "peek",
@@ -3032,7 +3032,7 @@
                 "open_issues": 4,
                 "owner": "ruby-prof",
                 "repo": "ruby-prof",
-                "stars": 2031,
+                "stars": 2030,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3175,7 +3175,7 @@
                 "open_issues": 40,
                 "owner": "MiniProfiler",
                 "repo": "rack-mini-profiler",
-                "stars": 3905,
+                "stars": 3904,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3196,7 +3196,7 @@
                 "open_issues": 0,
                 "owner": "danmayer",
                 "repo": "coverband",
-                "stars": 2692,
+                "stars": 2691,
                 "topics": [
                   "coverage-data",
                   "coverage-report",
@@ -3224,7 +3224,7 @@
                 "open_issues": 9,
                 "owner": "zombocom",
                 "repo": "rack-timeout",
-                "stars": 921,
+                "stars": 920,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3294,7 +3294,7 @@
                 "open_issues": 40,
                 "owner": "heartcombo",
                 "repo": "simple_form",
-                "stars": 8224,
+                "stars": 8222,
                 "topics": [
                   "dsl",
                   "form-builder",
@@ -3369,7 +3369,7 @@
                 "open_issues": 69,
                 "owner": "BetterErrors",
                 "repo": "better_errors",
-                "stars": 6855,
+                "stars": 6854,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3390,7 +3390,7 @@
                 "open_issues": 6,
                 "owner": "formtastic",
                 "repo": "formtastic",
-                "stars": 5201,
+                "stars": 5200,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3437,7 +3437,7 @@
                 "open_issues": 3,
                 "owner": "thoughtbot",
                 "repo": "suspenders",
-                "stars": 4037,
+                "stars": 4036,
                 "topics": [
                   "rails",
                   "template"
@@ -3461,7 +3461,7 @@
                 "open_issues": 1,
                 "owner": "thoughtbot",
                 "repo": "high_voltage",
-                "stars": 3227,
+                "stars": 3226,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3482,7 +3482,7 @@
                 "open_issues": 12,
                 "owner": "bokmann",
                 "repo": "font-awesome-rails",
-                "stars": 1850,
+                "stars": 1849,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3529,7 +3529,7 @@
                 "open_issues": 0,
                 "owner": "evrone",
                 "repo": "quiet_assets",
-                "stars": 1406,
+                "stars": 1405,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3776,7 +3776,7 @@
                 "open_issues": 81,
                 "owner": "javan",
                 "repo": "whenever",
-                "stars": 8845,
+                "stars": 8844,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -3823,7 +3823,7 @@
                 "open_issues": 1,
                 "owner": "sidekiq-cron",
                 "repo": "sidekiq-cron",
-                "stars": 1942,
+                "stars": 1941,
                 "topics": [
                   "cron-jobs",
                   "ruby",
@@ -3887,7 +3887,7 @@
                 "open_issues": 13,
                 "owner": "claudiob",
                 "repo": "yt",
-                "stars": 760,
+                "stars": 759,
                 "topics": [
                   "gem",
                   "oauth2",
@@ -3949,11 +3949,11 @@
                 "id": 1548802,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-11-27T23:02:04Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-02T07:15:42Z",
+                "open_issues": 1,
                 "owner": "activerecord-hackery",
                 "repo": "ransack",
-                "stars": 5856,
+                "stars": 5854,
                 "topics": [
                   "activerecord",
                   "rails",
@@ -4022,7 +4022,7 @@
                 "open_issues": 21,
                 "owner": "rack",
                 "repo": "rack-attack",
-                "stars": 5765,
+                "stars": 5764,
                 "topics": [
                   "rack",
                   "rack-attack",
@@ -4044,11 +4044,11 @@
                 "id": 8133216,
                 "language": "Ruby",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-02T00:58:39Z",
-                "open_issues": 55,
+                "last_commit": "2026-12-02T06:43:00Z",
+                "open_issues": 56,
                 "owner": "rubysec",
                 "repo": "bundler-audit",
-                "stars": 2764,
+                "stars": 2765,
                 "topics": [
                   "bundler-audit",
                   "dependency-checker",
@@ -4113,11 +4113,11 @@
                 "id": 3468618,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-12-01T01:13:28Z",
+                "last_commit": "2026-12-02T16:41:56Z",
                 "open_issues": 14,
                 "owner": "ohler55",
                 "repo": "oj",
-                "stars": 3227,
+                "stars": 3226,
                 "topics": [
                   "c",
                   "json",
@@ -4143,8 +4143,8 @@
                 "id": 180613,
                 "language": "C",
                 "license": "MIT",
-                "last_commit": "2026-11-04T02:26:41Z",
-                "open_issues": 75,
+                "last_commit": "2026-12-02T23:03:34Z",
+                "open_issues": 74,
                 "owner": "brianmario",
                 "repo": "yajl-ruby",
                 "stars": 1490,
@@ -4168,7 +4168,7 @@
                 "open_issues": 12,
                 "owner": "ruby",
                 "repo": "json",
-                "stars": 787,
+                "stars": 786,
                 "topics": [
                   "json",
                   "json-parser",
@@ -4233,7 +4233,7 @@
                 "id": 2479813,
                 "language": "Ruby",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-19T13:04:57Z",
+                "last_commit": "2026-12-03T07:40:08Z",
                 "open_issues": 3,
                 "owner": "msgpack",
                 "repo": "msgpack-ruby",
@@ -4312,7 +4312,7 @@
                 "open_issues": 173,
                 "owner": "aasm",
                 "repo": "aasm",
-                "stars": 5229,
+                "stars": 5228,
                 "topics": [
                   "aasm",
                   "activerecord",
@@ -4342,7 +4342,7 @@
                 "open_issues": 27,
                 "owner": "gocardless",
                 "repo": "statesman",
-                "stars": 1911,
+                "stars": 1910,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -4363,7 +4363,7 @@
                 "open_issues": 2,
                 "owner": "soveran",
                 "repo": "micromachine",
-                "stars": 525,
+                "stars": 524,
                 "topics": [
                   "finite-state-machine",
                   "lesscode",
@@ -4392,10 +4392,10 @@
                 "language": "Ruby",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-29T12:53:53Z",
-                "open_issues": 221,
+                "open_issues": 220,
                 "owner": "rouge-ruby",
                 "repo": "rouge",
-                "stars": 3457,
+                "stars": 3456,
                 "topics": [
                   "minitest",
                   "rubocop",
@@ -4453,7 +4453,7 @@
                 "open_issues": 22,
                 "owner": "slim-template",
                 "repo": "slim",
-                "stars": 5372,
+                "stars": 5371,
                 "topics": [
                   "ruby",
                   "slim",
@@ -4475,10 +4475,10 @@
                 "language": "Ruby",
                 "license": "MIT",
                 "last_commit": "2026-08-20T10:23:10Z",
-                "open_issues": 45,
+                "open_issues": 46,
                 "owner": "mustache",
                 "repo": "mustache",
-                "stars": 3082,
+                "stars": 3081,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -4527,7 +4527,7 @@
                 "open_issues": 33,
                 "owner": "faker-ruby",
                 "repo": "faker",
-                "stars": 11942,
+                "stars": 11944,
                 "topics": [
                   "fake",
                   "ruby"
@@ -4547,8 +4547,8 @@
                 "id": 361310,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-10-05T13:52:52Z",
-                "open_issues": 33,
+                "last_commit": "2026-12-02T19:45:31Z",
+                "open_issues": 28,
                 "owner": "teamcapybara",
                 "repo": "capybara",
                 "stars": 10176,
@@ -4574,7 +4574,7 @@
                 "open_issues": 63,
                 "owner": "thoughtbot",
                 "repo": "factory_bot",
-                "stars": 8161,
+                "stars": 8160,
                 "topics": [
                   "factories",
                   "factory-bot",
@@ -4601,11 +4601,11 @@
                 "id": 447184,
                 "language": "Ruby",
                 "license": "MIT",
-                "last_commit": "2026-12-01T17:43:28Z",
-                "open_issues": 63,
+                "last_commit": "2026-12-03T08:51:50Z",
+                "open_issues": 61,
                 "owner": "rspec",
                 "repo": "rspec-rails",
-                "stars": 5271,
+                "stars": 5270,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -4647,7 +4647,7 @@
                 "open_issues": 8,
                 "owner": "thoughtbot",
                 "repo": "factory_bot_rails",
-                "stars": 3134,
+                "stars": 3133,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -4668,7 +4668,7 @@
                 "open_issues": 57,
                 "owner": "rails",
                 "repo": "spring",
-                "stars": 2813,
+                "stars": 2812,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -4689,7 +4689,7 @@
                 "open_issues": 3,
                 "owner": "thoughtbot",
                 "repo": "shoulda",
-                "stars": 2201,
+                "stars": 2200,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:22:04.133Z"
@@ -4731,7 +4731,7 @@
                 "open_issues": 129,
                 "owner": "freerange",
                 "repo": "mocha",
-                "stars": 1280,
+                "stars": 1279,
                 "topics": [
                   "minitest",
                   "mock",
@@ -4836,7 +4836,7 @@
                 "open_issues": 28,
                 "owner": "hanami",
                 "repo": "hanami",
-                "stars": 6431,
+                "stars": 6430,
                 "topics": [
                   "api",
                   "hanami",
@@ -4864,7 +4864,7 @@
                 "open_issues": 4,
                 "owner": "soveran",
                 "repo": "cuba",
-                "stars": 1446,
+                "stars": 1445,
                 "topics": [
                   "lesscode",
                   "micro-framework",
@@ -4884,7 +4884,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:08:00.010Z",
+    "last_updated": "2026-12-03T10:38:57.657Z",
     "original_repository_info": {
       "archived": false,
       "description": "Ruby and Ruby on Rails bookmarks collection",
@@ -4896,7 +4896,7 @@
       "open_issues": 1,
       "owner": "dreikanter",
       "repo": "ruby-bookmarks",
-      "stars": 2306,
+      "stars": 2305,
       "topics": [
         "awesome",
         "awesome-list",
